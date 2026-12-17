@@ -1,7 +1,7 @@
 ﻿using Core.DTOs.Assignments;
 using FluentValidation;
 
-namespace Core.Validators.AssignmentValidator
+namespace Core.Validators.AssignmentValidators
 {
     public class AssignmentStatusUpdateDtoValidator : AbstractValidator<AssignmentStatusUpdateDto>
     {
